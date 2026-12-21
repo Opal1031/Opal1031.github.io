@@ -256,6 +256,7 @@ main {
 .publication-entry .publication-title-en { margin-top: 6px; }
 .publication-entry .publication-authors { margin-top: 10px; color: #555; }
 .publication-entry .publication-authors strong { color: var(--ink); font-weight: 600; }
+.publication-entry .publication-venue { margin-top: 6px; color: var(--ink); }
 .certificate-image-link {
   display: block;
   width: min(100%, 220px);
