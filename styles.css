@@ -256,12 +256,17 @@ main {
 .publication-entry .publication-title-en { margin-top: 6px; }
 .publication-entry .publication-authors { margin-top: 10px; color: #555; }
 .publication-entry .publication-authors strong { color: var(--ink); font-weight: 600; }
-.certificate-placeholder {
+.certificate-image-link {
+  display: block;
   width: min(100%, 220px);
-  aspect-ratio: 210 / 297;
+  overflow: hidden;
   border: 1px solid #d6d6d2;
   border-radius: 2px;
-  background: #fafafa;
+}
+.certificate-image-link img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 .entries time {
   padding-top: 2px;
