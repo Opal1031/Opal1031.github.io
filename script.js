@@ -23,6 +23,44 @@ function updateTimeline() {
   progress.style.height = `${percent * 100}%`;
 }
 
+async function copyContact(value) {
+  if (navigator.clipboard?.writeText) {
+    try {
+      await navigator.clipboard.writeText(value);
+      return;
+    } catch {
+      // Fall back when clipboard access is unavailable in the current browser context.
+    }
+  }
+
+  const field = document.createElement('textarea');
+  field.value = value;
+  field.setAttribute('readonly', '');
+  field.style.position = 'fixed';
+  field.style.opacity = '0';
+  document.body.append(field);
+  field.select();
+  const copied = document.execCommand('copy');
+  field.remove();
+  if (!copied) throw new Error('Clipboard copy failed');
+}
+
+document.querySelectorAll('[data-copy]').forEach((button) => {
+  const label = button.querySelector('small');
+  const originalLabel = label.textContent;
+  let resetTimer;
+  button.addEventListener('click', async () => {
+    try {
+      await copyContact(button.dataset.copy);
+      label.textContent = 'Copied';
+    } catch {
+      label.textContent = 'Failed';
+    }
+    window.clearTimeout(resetTimer);
+    resetTimer = window.setTimeout(() => { label.textContent = originalLabel; }, 1800);
+  });
+});
+
 window.addEventListener('scroll', updateTimeline, { passive: true });
 window.addEventListener('resize', updateTimeline);
 updateTimeline();

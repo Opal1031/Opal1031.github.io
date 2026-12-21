@@ -16,6 +16,18 @@
           <i></i>
           <span>Profile</span>
         </a>
+        <a href="#certificates" data-nav="certificates">
+          <i></i>
+          <span>Certificates</span>
+        </a>
+        <a href="#education" data-nav="education">
+          <i></i>
+          <span>Education</span>
+        </a>
+        <a href="#publications" data-nav="publications">
+          <i></i>
+          <span>Publications</span>
+        </a>
         <a href="#affiliations" data-nav="affiliations">
           <i></i>
           <span>Affiliations</span>
@@ -28,9 +40,9 @@
           <i></i>
           <span>Activities</span>
         </a>
-        <a href="#education" data-nav="education">
+        <a href="#academic" data-nav="academic">
           <i></i>
-          <span>Education</span>
+          <span>Academic</span>
         </a>
         <b aria-hidden="true">
           <em data-progress></em>
@@ -40,43 +52,81 @@
     <main>
       <section class="profile tracked-section" id="profile" data-section="profile">
         <div class="profile-photo">
-          <img src="assets/profile.jpg" alt="MinseoKim 프로필 사진">
+          <img src="assets/profile.jpg" alt="Minseo Kim 프로필 사진">
         </div>
-        <div class="profile-copy">
-          <p class="label">CTF Player · University Student</p>
-          <h1>Minseo Kim <span>(Op4l_)</span>
-          </h1>
-          <div class="focus-tags">
-            <span>Web</span>
-            <span>Crypto</span>
-            <span>Misc</span>
+        <div class="profile-details">
+          <div class="profile-copy">
+            <p class="label">CTF Player · University Student</p>
+            <h1>Minseo Kim <span>(Op4l_)</span>
+            </h1>
+            <div class="focus-tags">
+              <span>Web</span>
+              <span>Misc</span>
+            </div>
           </div>
-          <p class="intro">Web Hacking을 중심으로 보안 취약점과 익스플로잇 기법을 공부하고 있습니다.</p>
+          <div class="now">
+            <p>Based in<br>
+              <strong>Busan, Korea</strong>
+            </p>
+          </div>
+          <div class="contact-box">
+            <button class="contact-item copy-contact" type="button" data-copy="kimminseo5004@gmail.com" title="클릭하여 복사">
+              <small aria-live="polite">Email</small>
+              <strong>kimminseo5004@gmail.com</strong>
+            </button>
+            <button class="contact-item copy-contact" type="button" data-copy="@opal_1031" title="클릭하여 복사">
+              <small aria-live="polite">Discord</small>
+              <strong>@opal_1031</strong>
+            </button>
+            <a href="https://opal1031.tistory.com/" target="_blank" rel="noreferrer">
+              <small>Blog</small>
+              <strong>opal1031.tistory.com ↗</strong>
+            </a>
+            <a href="https://github.com/Opal1031" target="_blank" rel="noreferrer">
+              <small>GitHub</small>
+              <strong>github.com/Opal1031 ↗</strong>
+            </a>
+          </div>
         </div>
-        <div class="now">
-          <p>Based in<br>
-            <strong>Busan, Korea</strong>
-          </p>
-          <p>Studying at<br>
-            <strong>Pukyong National University</strong>
-            <br>Computer Engineering</p>
+      </section>
+      <section class="timeline tracked-section" id="certificates" data-section="certificates">
+        <header>
+          <h2>Certificates</h2>
+        </header>
+        <div class="certificate-gallery">
+          <figure class="certificate-item">
+            <div class="certificate-placeholder" aria-hidden="true"></div>
+            <figcaption>KISA WhiteHat School 4th 수료증</figcaption>
+          </figure>
         </div>
-        <div class="contact-box">
-          <a href="mailto:kimminseo5004@gmail.com">
-            <small>Email</small>
-            <strong>kimminseo5004@gmail.com</strong>
+      </section>
+      <section class="timeline tracked-section" id="education" data-section="education">
+        <header>
+          <h2>Education</h2>
+        </header>
+        <div class="entries">
+          <a class="entry" href="https://whsedu.kr/home/kor/main.do" target="_blank" rel="noreferrer">
+            <time>Jun 2026 -<br>Dec 2026</time>
+            <div>
+              <h3>KISA WhiteHat School 4th</h3>
+              <p>Mentee</p>
+            </div>
+            <span aria-hidden="true">↗</span>
           </a>
-          <span class="contact-item">
-            <small>Discord</small>
-            <strong>@opal_1031</strong>
-          </span>
-          <a href="https://opal1031.tistory.com/" target="_blank" rel="noreferrer">
-            <small>Blog</small>
-            <strong>opal1031.tistory.com ↗</strong>
-          </a>
-          <a href="https://github.com/Opal1031" target="_blank" rel="noreferrer">
-            <small>GitHub</small>
-            <strong>github.com/Opal1031 ↗</strong>
+        </div>
+      </section>
+      <section class="timeline tracked-section" id="publications" data-section="publications">
+        <header>
+          <h2>Publications</h2>
+        </header>
+        <div class="entries">
+          <a class="entry publication-entry" href="assets/publications/cisc-w-2026-multiturn-jailbreak.pdf" target="_blank" rel="noreferrer">
+            <div>
+              <h3>최신 상용 LLM의 세대 간 멀티턴 탈옥 저항성 비교 연구</h3>
+              <p class="publication-title-en" lang="en">A Comparative Study of Resistance to Multi-Turn Jailbreaks Across Generations of Recent Commercial LLMs</p>
+              <p class="publication-authors">박민서, <strong>김민서</strong>, 김준상, 정승민, 고윤서, 신상욱</p>
+            </div>
+            <span aria-hidden="true">↗</span>
           </a>
         </div>
       </section>
@@ -86,33 +136,15 @@
           <h2>Organizations</h2>
         </header>
         <div class="entries affiliation-list">
-          <a class="entry is-current" href="https://whsedu.kr/home/kor/main.do" target="_blank" rel="noreferrer">
-            <time>Jun 2026 -</time>
+          <a class="entry is-current" href="https://rubiyalab.team/" target="_blank" rel="noreferrer">
+            <time>Dec 2026 -</time>
             <div>
-              <h3>KISA WhiteHat School 4th</h3>
+              <h3>RubiyaLab UGG</h3>
               <p>
-                <b>Mentee</b> · Jun 2026 -</p>
+                <b>CTF Team Participant</b> · Dec 2026 -</p>
             </div>
             <span aria-hidden="true">↗</span>
           </a>
-          <a class="entry is-current" href="https://ctftime.org/team/439100" target="_blank" rel="noreferrer">
-            <time>Jun 2026 -</time>
-            <div>
-              <h3>Op4l_Lab</h3>
-              <p>
-                <b>CTF Team Lead</b> · Jun 2026 -</p>
-            </div>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <article class="is-current">
-            <time>Jun 2026 -</time>
-            <div>
-              <h3>NAN <span>(국립부경대학교 컴퓨터·인공지능공학부 과동아리)</span>
-              </h3>
-              <p>
-                <b>Executive</b> · Jun 2026 -</p>
-            </div>
-          </article>
           <a class="entry is-current" href="https://pknu-lacuc.github.io/" target="_blank" rel="noreferrer">
             <time>Mar 2026 -</time>
             <div>
@@ -129,7 +161,9 @@
               <h3>CERT-IS <span>(국립부경대학교 정보보안 동아리)</span>
               </h3>
               <p>
-                <b>Executive</b> · Jul 2026 -</p>
+                <b>Vice President</b> · Jan 2027 -</p>
+              <p>
+                <b>Executive</b> · Jul 2026 - Dec 2026</p>
               <p>
                 <b>Member</b> · Mar 2026 - Jun 2026</p>
             </div>
@@ -140,9 +174,29 @@
               <h3>GDGoC PKNU <span>(Google Developer Groups on Campus · PKNU)</span>
               </h3>
               <p>
-                <b>Core Member</b> · Dec 2025 -</p>
+                <b>Lead</b> · Jan 2027 -</p>
+              <p>
+                <b>Core Member</b> · Dec 2025 - Dec 2026</p>
               <p>
                 <b>Beginner · FE</b> · Sep 2025 - Feb 2026</p>
+            </div>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <article class="is-current">
+            <time>Jun 2026 -</time>
+            <div>
+              <h3>NAN <span>(국립부경대학교 컴퓨터·인공지능공학부 과동아리)</span>
+              </h3>
+              <p>
+                <b>Executive</b> · Jun 2026 -</p>
+            </div>
+          </article>
+          <a class="entry" href="https://ctftime.org/team/439100" target="_blank" rel="noreferrer">
+            <time>Jun 2026 -<br>Dec 2026</time>
+            <div>
+              <h3>Op4l_Lab</h3>
+              <p>
+                <b>CTF Team Lead</b> · Jun 2026 - Dec 2026</p>
             </div>
             <span aria-hidden="true">↗</span>
           </a>
@@ -256,112 +310,122 @@
           <p>Projects, Studies &amp; Contests</p>
           <h2>Activities</h2>
         </header>
-        <div class="entries">
-          <a class="entry activity-entry" href="https://github.com/WHS4-RUBY" target="_blank" rel="noreferrer">
-            <time>Aug 2026 -<br>Oct 2026</time>
-            <div>
-              <h3>WhiteHat School Team Project · RUBY</h3>
-              <p>
-                <span class="activity-tag">Project</span>PM · AI의 자동화 공격으로부터 저항력을 가진 시스템 제작 연구 및 방법론 정리</p>
+        <div class="activity-groups">
+          <section class="activity-group" aria-labelledby="security-activities">
+            <h3 id="security-activities">Security &amp; Research</h3>
+            <div class="entries">
+              <a class="entry activity-entry" href="https://github.com/WHS4-RUBY" target="_blank" rel="noreferrer">
+                <time>Aug 2026 -<br>Oct 2026</time>
+                <div>
+                  <h3>WhiteHat School Team Project · RUBY</h3>
+                  <p>
+                    <span class="activity-tag">Project</span>PM · AI의 자동화 공격으로부터 저항력을 가진 시스템 제작 연구 및 방법론 정리</p>
+                </div>
+                <span>↗</span>
+              </a>
+              <a class="entry activity-entry" href="https://github.com/Opal1031/LACUC_LLM_Jailbreak" target="_blank" rel="noreferrer">
+                <time>Mar 2026 -<br>Sep 2026</time>
+                <div>
+                  <h3>산학협력프로젝트</h3>
+                  <p>
+                    <span class="activity-tag">Project</span>LLM 기반 AI 서비스에서의 공격 수행 및 포렌식 분석</p>
+                </div>
+                <span>↗</span>
+              </a>
+              <a class="entry activity-entry" href="https://github.com/Opal1031/SocketProgramming_WebSecLab" target="_blank" rel="noreferrer">
+                <time>Jan 2026 -<br>Mar 2026</time>
+                <div>
+                  <h3>Socket Programming &amp; Web Security Lab</h3>
+                  <p>
+                    <span class="activity-tag">Study</span>React · Flask · Socket.io 채팅 서비스의 XSS, IDOR, 세션 취약점 실습</p>
+                </div>
+                <span>↗</span>
+              </a>
             </div>
-            <span>↗</span>
-          </a>
-          <a class="entry activity-entry" href="https://github.com/Opal1031/LACUC_LLM_Jailbreak" target="_blank" rel="noreferrer">
-            <time>Mar 2026 -<br>Sep 2026</time>
-            <div>
-              <h3>산학협력프로젝트</h3>
-              <p>
-                <span class="activity-tag">Project</span>LLM 기반 AI 서비스에서의 공격 수행 및 포렌식 분석</p>
+          </section>
+          <section class="activity-group" aria-labelledby="cs-activities">
+            <h3 id="cs-activities">CS</h3>
+            <div class="entries">
+              <a class="entry activity-entry" href="https://github.com/Opal1031/GDGoC_Python_Study" target="_blank" rel="noreferrer">
+                <time>Mar 2026 -<br>Aug 2026</time>
+                <div>
+                  <h3>GDGoC Python Study</h3>
+                  <p>
+                    <span class="activity-tag">Study</span>파이썬 트랙 멘토 · 주차별 문제와 GitHub 피드백 운영</p>
+                </div>
+                <span>↗</span>
+              </a>
+              <a class="entry activity-entry" href="https://github.com/Opal1031/GDGoC_Beginner_Team1" target="_blank" rel="noreferrer">
+                <time>Jan 2026 -<br>Feb 2026</time>
+                <div>
+                  <h3>GDGoC Study Board</h3>
+                  <p>
+                    <span class="activity-tag">Project</span>React · Spring 기반 GDGoC 스터디 홍보 게시판</p>
+                </div>
+                <span>↗</span>
+              </a>
+              <a class="entry activity-entry" href="https://github.com/Opal1031/GDGoC_FE_Beginner" target="_blank" rel="noreferrer">
+                <time>Sep 2025 -<br>Dec 2025</time>
+                <div>
+                  <h3>GDGoC Frontend Beginner</h3>
+                  <p>
+                    <span class="activity-tag">Study</span>HTML · CSS · JavaScript · React 주차별 과제</p>
+                </div>
+                <span>↗</span>
+              </a>
+              <a class="entry activity-entry" href="https://github.com/Opal1031/KBO_Bot" target="_blank" rel="noreferrer">
+                <time>Aug 2025 -<br>Sep 2025</time>
+                <div>
+                  <h3>KBO Bot</h3>
+                  <p>
+                    <span class="activity-tag">Project</span>순위 · 일정 · 결과를 제공하는 Python 기반 Discord 봇</p>
+                </div>
+                <span>↗</span>
+              </a>
+              <a class="entry activity-entry" href="https://github.com/Opal1031/Smashing" target="_blank" rel="noreferrer">
+                <time>Mar 2025 -<br>Jun 2025</time>
+                <div>
+                  <h3>Smashing</h3>
+                  <p>
+                    <span class="activity-tag">Project</span>공지 · 갤러리 · 조 편성 기능을 갖춘 탁구 동아리 웹사이트</p>
+                </div>
+                <span>↗</span>
+              </a>
+              <a class="entry activity-entry" href="https://github.com/Opal1031/2022_Data_Analysis" target="_blank" rel="noreferrer">
+                <time>Dec 2022</time>
+                <div>
+                  <h3>2022 PKNU Data Analysis Contest</h3>
+                  <p>
+                    <span class="activity-tag">Contest</span>데이터 분석 강의를 참고해 학습·실습한 뒤 참가한 교내 공모전</p>
+                </div>
+                <span>↗</span>
+              </a>
+              <a class="entry activity-entry" href="https://github.com/Opal1031/2022_Hackathon" target="_blank" rel="noreferrer">
+                <time>Nov 2022</time>
+                <div>
+                  <h3>2022 Hackathon</h3>
+                  <p>
+                    <span class="activity-tag">Contest</span>음역대를 기반으로 노래를 추천하는 프로그램</p>
+                </div>
+                <span>↗</span>
+              </a>
+              <a class="entry activity-entry" href="https://github.com/Opal1031/TeamSwitch" target="_blank" rel="noreferrer">
+                <time>Jul 2021</time>
+                <div>
+                  <h3>2021 Hackathon</h3>
+                  <p>
+                    <span class="activity-tag">Contest</span>외부 날씨 정보를 받아 사용자에게 제공하는 프로젝트</p>
+                </div>
+                <span>↗</span>
+              </a>
             </div>
-            <span>↗</span>
-          </a>
-          <a class="entry activity-entry" href="https://github.com/Opal1031/GDGoC_Python_Study" target="_blank" rel="noreferrer">
-            <time>Mar 2026 -<br>Aug 2026</time>
-            <div>
-              <h3>GDGoC Python Study</h3>
-              <p>
-                <span class="activity-tag">Study</span>파이썬 트랙 멘토 · 주차별 문제와 GitHub 피드백 운영</p>
-            </div>
-            <span>↗</span>
-          </a>
-          <a class="entry activity-entry" href="https://github.com/Opal1031/SocketProgramming_WebSecLab" target="_blank" rel="noreferrer">
-            <time>Jan 2026 -<br>Mar 2026</time>
-            <div>
-              <h3>Socket Programming &amp; Web Security Lab</h3>
-              <p>
-                <span class="activity-tag">Study</span>React · Flask · Socket.io 채팅 서비스의 XSS, IDOR, 세션 취약점 실습</p>
-            </div>
-            <span>↗</span>
-          </a>
-          <a class="entry activity-entry" href="https://github.com/Opal1031/GDGoC_Beginner_Team1" target="_blank" rel="noreferrer">
-            <time>Jan 2026 -<br>Feb 2026</time>
-            <div>
-              <h3>GDGoC Study Board</h3>
-              <p>
-                <span class="activity-tag">Project</span>React · Spring 기반 GDGoC 스터디 홍보 게시판</p>
-            </div>
-            <span>↗</span>
-          </a>
-          <a class="entry activity-entry" href="https://github.com/Opal1031/GDGoC_FE_Beginner" target="_blank" rel="noreferrer">
-            <time>Sep 2025 -<br>Dec 2025</time>
-            <div>
-              <h3>GDGoC Frontend Beginner</h3>
-              <p>
-                <span class="activity-tag">Study</span>HTML · CSS · JavaScript · React 주차별 과제</p>
-            </div>
-            <span>↗</span>
-          </a>
-          <a class="entry activity-entry" href="https://github.com/Opal1031/KBO_Bot" target="_blank" rel="noreferrer">
-            <time>Aug 2025 -<br>Sep 2025</time>
-            <div>
-              <h3>KBO Bot</h3>
-              <p>
-                <span class="activity-tag">Project</span>순위 · 일정 · 결과를 제공하는 Python 기반 Discord 봇</p>
-            </div>
-            <span>↗</span>
-          </a>
-          <a class="entry activity-entry" href="https://github.com/Opal1031/Smashing" target="_blank" rel="noreferrer">
-            <time>Mar 2025 -<br>Jun 2025</time>
-            <div>
-              <h3>Smashing</h3>
-              <p>
-                <span class="activity-tag">Project</span>공지 · 갤러리 · 조 편성 기능을 갖춘 탁구 동아리 웹사이트</p>
-            </div>
-            <span>↗</span>
-          </a>
-          <a class="entry activity-entry" href="https://github.com/Opal1031/2022_Data_Analysis" target="_blank" rel="noreferrer">
-            <time>Dec 2022</time>
-            <div>
-              <h3>2022 PKNU Data Analysis Contest</h3>
-              <p>
-                <span class="activity-tag">Contest</span>데이터 분석 강의를 참고해 학습·실습한 뒤 참가한 교내 공모전</p>
-            </div>
-            <span>↗</span>
-          </a>
-          <a class="entry activity-entry" href="https://github.com/Opal1031/2022_Hackathon" target="_blank" rel="noreferrer">
-            <time>Nov 2022</time>
-            <div>
-              <h3>2022 Hackathon</h3>
-              <p>
-                <span class="activity-tag">Contest</span>음역대를 기반으로 노래를 추천하는 프로그램</p>
-            </div>
-            <span>↗</span>
-          </a>
-          <a class="entry activity-entry" href="https://github.com/Opal1031/TeamSwitch" target="_blank" rel="noreferrer">
-            <time>Jul 2021</time>
-            <div>
-              <h3>2021 Hackathon</h3>
-              <p>
-                <span class="activity-tag">Contest</span>외부 날씨 정보를 받아 사용자에게 제공하는 프로젝트</p>
-            </div>
-            <span>↗</span>
-          </a>
+          </section>
         </div>
       </section>
-      <section class="timeline tracked-section" id="education" data-section="education">
+      <section class="timeline tracked-section" id="academic" data-section="academic">
         <header>
-          <p>Education</p>
-          <h2>Background</h2>
+          <p>Schools</p>
+          <h2>Academic</h2>
         </header>
         <div class="entries">
           <article class="is-current">
