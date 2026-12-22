@@ -252,7 +252,6 @@ main {
   border-bottom: 1px solid var(--line);
 }
 .entries article { grid-template-columns: 94px minmax(0, 1fr); }
-.entries .publication-entry { grid-template-columns: minmax(0, 1fr) 16px; }
 .publication-entry .publication-title-en { margin-top: 6px; }
 .publication-entry .publication-authors { margin-top: 10px; color: #555; }
 .publication-entry .publication-authors strong { color: var(--ink); font-weight: 600; }
@@ -313,7 +312,9 @@ main {
 .entry:hover { background: #fafafa; }
 .entry:hover h3 { text-decoration: underline; }
 .entry:hover > span { transform: translate(2px, -2px); }
+.publication-groups,
 .activity-groups { display: grid; gap: 32px; }
+.publication-group > h3,
 .activity-group > h3 {
   margin: 0 0 10px;
   font-size: 12px;
